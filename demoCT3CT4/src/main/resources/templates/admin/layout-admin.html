@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$DECORATOR_TITLE | Admin Dashboard">Admin Panel</title>
+
+    <!-- Bootstrap & FontAwesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body { display: flex; flex-direction: column; min-height: 100vh; }
+        .wrapper { flex: 1; display: flex; }
+        .content-container { flex: 1; padding: 20px; }
+        .sidebar { min-width: 250px; }
+    </style>
+</head>
+<body>
+<header th:replace="~{admin/fragments/header :: header}"></header>
+
+<div class="wrapper">
+    <aside th:replace="~{admin/fragments/left :: left-sidebar}" class="sidebar bg-light"></aside>
+
+    <main class="content-container">
+        <!-- Nơi file con sẽ inject -->
+        <div layout:fragment="content"></div>
+    </main>
+</div>
+
+<footer th:replace="~{admin/fragments/footer :: footer-main}"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<nav th:fragment="left-sidebar" class="sidebar collapse show d-md-block">
+    <div class="position-sticky pt-3">
+        <ul class="nav flex-column">
+            <li class="nav-item">
+                <a class="nav-link" aria-current="page" th:href="@{/admin}">
+                    <i class="fas fa-tachometer-alt me-2"></i> Dashboard
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" th:href="@{/admin/categories}">
+                    <i class="fas fa-list-alt me-2"></i> Categories
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" th:href="@{/admin/products}">
+                    <i class="fas fa-box-open me-2"></i> Products
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>

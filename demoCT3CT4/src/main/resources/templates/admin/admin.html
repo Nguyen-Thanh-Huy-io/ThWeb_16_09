@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang quản trị Admin</title>
+    <link rel="stylesheet" th:href="@{/css/bootstrap.min.css}" />
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="mb-4">Chào mừng Admin!</h2>
+        <div class="list-group">
+            <a th:href="@{/admin/categories}" class="list-group-item list-group-item-action">Quản lý Danh mục</a>
+            <a th:href="@{/admin/users}" class="list-group-item list-group-item-action">Quản lý Người dùng</a>
+            <a th:href="@{/admin/videos}" class="list-group-item list-group-item-action">Quản lý Video</a>
+        </div>
+        <a th:href="@{/logout}" class="btn btn-danger mt-4">Đăng xuất</a>
+    </div>
+</body>
+</html>
